@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page settings -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Syeda Aliza Rizvi, Software / Web Development Intern at Archaeo Agency Pvt Ltd.">
+  <title>Syeda Aliza Rizvi | Web Development Portfolio</title>
+
+  <!-- Fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Our own design file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="#home" class="logo">Aliza<span>.</span></a>
+
+    <nav id="nav-links" class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="theme-btn" class="icon-btn" aria-label="Switch light or dark theme">🌙</button>
+      <button id="menu-btn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <p class="eyebrow">Software / Web Development Intern · Archaeo Agency</p>
+      <h1>Hi, I'm <span class="highlight">Syeda Aliza Rizvi</span>.<br>I build websites that work.</h1>
+      <p class="hero-text">
+        BS Software Engineering student. I make websites, WordPress themes and
+        small web apps, for real businesses and for agency client demos.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">See my projects</a>
+        <a href="https://github.com/Aliza-Rizvi" target="_blank" rel="noopener" class="btn btn-outline">My GitHub</a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <h2 class="section-title">About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a BS Software Engineering student at Riphah International University.
+            Since September 2026 I have been working as a Software / Web Development Intern at
+            <strong>Archaeo Agency Pvt Ltd</strong> in the Technology &amp; Digital Solutions department.
+          </p>
+          <p>
+            In my internship I build client demo websites, online stores, WordPress themes and
+            plugins, and small web apps. I also use AI tools like <strong>Claude</strong> to plan,
+            build and test my work faster.
+          </p>
+        </div>
+
+        <!-- Internship details card -->
+        <ul class="facts-card">
+          <li><span>Organization</span>Archaeo Agency Pvt Ltd</li>
+          <li><span>Role</span>Software / Web Development Intern</li>
+          <li><span>Period</span>10 Sep 2026 – 24 Jan 2027</li>
+          <li><span>Mode</span>Remote · 15 hours per week</li>
+          <li><span>Supervisor</span>Syed Aun Muhammad, Director</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <h2 class="section-title">What I learned</h2>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-icon">🧱</span><h3>Front-end Development</h3><p>HTML, CSS and JavaScript pages that work on phone and laptop.</p></article>
+        <article class="skill-card"><span class="skill-icon">🧊</span><h3>3D &amp; Animation</h3><p>3D scenes with Three.js and scroll animations with GSAP.</p></article>
+        <article class="skill-card"><span class="skill-icon">🅦</span><h3>WordPress</h3><p>Custom themes, plugins and WooCommerce online stores.</p></article>
+        <article class="skill-card"><span class="skill-icon">🤝</span><h3>Client Demo Sites</h3><p>Quick demo websites the agency sends to new clients.</p></article>
+        <article class="skill-card"><span class="skill-icon">⚙️</span><h3>Web Apps &amp; Automation</h3><p>Google Sheets, Apps Script and Netlify for real business tools.</p></article>
+        <article class="skill-card"><span class="skill-icon">🐞</span><h3>Testing &amp; Debugging</h3><p>Checking pages on different screens and fixing bugs.</p></article>
+        <article class="skill-card"><span class="skill-icon">✨</span><h3>AI-assisted Development</h3><p>Building with Claude and the Archaeo Design Vault.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Internship projects</h2>
+
+      <!-- Filter buttons: data-filter tells JavaScript which category to show -->
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="website">Websites</button>
+        <button class="filter-btn" data-filter="wordpress">WordPress</button>
+        <button class="filter-btn" data-filter="agency">Agency demos</button>
+        <button class="filter-btn" data-filter="webapp">Web apps</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+
+      <!-- JavaScript fills this box with project cards -->
+      <div class="projects-grid" id="projects-grid"></div>
+      <p class="empty-msg" id="empty-msg" hidden>No projects in this category yet.</p>
+    </section>
+
+    <!-- ===== TIMELINE ===== -->
+    <section id="timeline" class="section">
+      <h2 class="section-title">Internship timeline</h2>
+      <ol class="timeline">
+        <li><span class="t-date">10 Sep 2026</span><h3>Orientation</h3><p>Introduction meeting with my supervisor. Learned GitHub basics (repository, push) and explored GitHub, Figma, Claude and VS Code.</p></li>
+        <li class="t-break"><span class="t-date">12 – 23 Oct</span><h3>Midterm exams</h3><p>Break for university midterms.</p></li>
+        <li><span class="t-date">Week 1 · 26 – 30 Oct</span><h3>Websites &amp; WordPress</h3><p>Haveli &amp; Co. Realty site, online stores, and WordPress themes + plugins for LevelUp Gear and dumplify.</p></li>
+        <li><span class="t-date">Week 2 · 2 – 6 Nov</span><h3>3D website</h3><p>Soomi cosmetics website with Three.js and GSAP.</p></li>
+        <li><span class="t-date">Week 3 · 9 – 13 Nov</span><h3>Business web apps</h3><p>Hisaab (ledger) apps for Quality Chicken Shop with Google Sheets, and store websites.</p></li>
+        <li><span class="t-date">Week 4 · 16 – 20 Nov</span><h3>Agency platform &amp; demos</h3><p>DM OS outreach platform, PASA Cafe and the Gio Plumbing demo.</p></li>
+        <li><span class="t-date">Week 5 · 23 – 27 Nov</span><h3>Design Vault demos</h3><p>Mehrab Estates from Archaeo Design Vault references, Deo and Duke plumbing demos.</p></li>
+        <li><span class="t-date">Week 6 · 30 Nov – 6 Dec</span><h3>Portfolio &amp; mobile app</h3><p>More plumbing demos, this portfolio website, and the Tornado Fries app upgrade.</p></li>
+        <li class="t-next"><span class="t-date">7 Dec – 24 Jan</span><h3>Next</h3><p>Remaining internship weeks.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <h2 class="section-title">Let's connect</h2>
+      <p>See my code and projects on GitHub.</p>
+      <a href="https://github.com/Aliza-Rizvi" target="_blank" rel="noopener" class="btn btn-primary">github.com/Aliza-Rizvi</a>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Syeda Aliza Rizvi · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <!-- Our JavaScript file (loaded last, so the page is ready) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
