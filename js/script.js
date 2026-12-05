@@ -86,14 +86,15 @@ const projects = [
     links: [{ label: "View site", url: "https://claude.ai/artifact/YJ3hkkeoLYN4teakR3D64j" }]
   },
   {
-    title: "DM OS",
+    title: "The Clock House",
     date: "Nov 2026",
-    categories: ["webapp", "agency"],
-    emoji: "📨",
-    color: "#cfe5df",
+    categories: ["website"],
+    emoji: "🕰️",
+    color: "#e8dcc4",
     image: "",
-    description: "Outreach platform for Archaeo Agency's team, with a glass-style dashboard and six colour themes.",
-    tags: ["Web app", "Dashboard"]
+    description: "3D luxury wall-clock store for my own clock brand: animated clock intro, 3D clock showcase, walnut and brass collections, personalised engraving and cash on delivery.",
+    tags: ["Three.js", "GSAP", "JavaScript"],
+    links: [{ label: "View site", url: "projects/clockhouse/index.html" }]
   },
   {
     title: "PASA Cafe",
