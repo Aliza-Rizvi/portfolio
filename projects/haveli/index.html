@@ -1,0 +1,250 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Haveli &amp; Co. Realty</title>
+<meta name="description" content="Family-run Lahore real estate agency. Houses, apartments and plots for sale and rent in DHA, Gulberg, Bahria Town, Johar Town and Model Town.">
+  <meta name="theme-color" content="#FAF9F6">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haveli &amp; Co. Realty">
+  <meta property="og:locale" content="en_PK">
+  <meta property="og:title" content="Haveli &amp; Co. Realty | Find a place that feels like home.">
+  <meta property="og:description" content="Houses, apartments and plots for sale and rent across DHA, Gulberg, Bahria Town, Johar Town and Model Town, Lahore.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Structured data: helps search engines show the business details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Haveli & Co. Realty",
+    "slogan": "Find a place that feels like home.",
+    "telephone": "+92 300 1234567",
+    "email": "info@havelirealty.com",
+    "foundingDate": "2009",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "24-B Main Boulevard, Gulberg III",
+      "addressLocality": "Lahore",
+      "addressCountry": "PK"
+    },
+    "areaServed": ["DHA", "Gulberg", "Bahria Town", "Johar Town", "Model Town"],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }]
+  }
+  </script>
+<a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Haveli &amp; Co. Realty, home">
+        <span class="brand__name"><strong>Haveli</strong> &amp; Co.</span>
+        <span class="brand__tag">Realty</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="nav-saved" href="properties.html?saved=1" data-saved-link aria-label="Saved properties (0)">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="nav-saved__count" data-fav-count hidden>0</span>
+        </a>
+        <a class="btn btn--primary header-cta" href="contact.html">Book a viewing</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero + search ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-photo width="1920" height="1080" fetchpriority="high"
+             alt="Contemporary family home exterior in the evening light">
+      </div>
+      <div class="container">
+        <p class="eyebrow">Lahore &middot; Sales &amp; rentals</p>
+        <h1 id="hero-title">Find a place that feels like home.</h1>
+        <p class="hero__lead">Houses, apartments and plots across DHA, Gulberg, Bahria Town, Johar Town and Model Town, guided by a family-run team since 2009.</p>
+
+        <!-- Search bar: submits to properties.html with the chosen filters in the URL -->
+        <form class="search" id="search-form" action="properties.html" method="get" aria-label="Search properties">
+          <div>
+            <label for="search-status">Looking to</label>
+            <select id="search-status" name="status">
+              <option value="">Buy or rent</option>
+              <option value="sale">Buy</option>
+              <option value="rent">Rent</option>
+            </select>
+          </div>
+          <div>
+            <label for="search-location">Location</label>
+            <select id="search-location" name="location"><option value="">All areas</option></select>
+          </div>
+          <div>
+            <label for="search-type">Property type</label>
+            <select id="search-type" name="type"><option value="">All types</option></select>
+          </div>
+          <div>
+            <label for="search-price">Price range</label>
+            <select id="search-price" name="price"><option value="">Any price</option></select>
+          </div>
+          <button class="btn btn--accent" type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Featured listings ===== -->
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2 id="featured-title">Homes we’re proud to present</h2>
+          </div>
+          <a class="text-link" href="properties.html">View all properties &rarr;</a>
+        </div>
+        <div class="cards" id="featured-grid"></div>
+        <noscript><p>Please enable JavaScript to see our listings, or <a href="properties.html">browse all properties</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===== Why choose us ===== -->
+    <section class="section section--white" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Why Haveli &amp; Co.</p>
+          <h2 id="why-title">A calmer way to buy, sell and rent.</h2>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <span class="feature__num">01</span>
+            <h3>Local knowledge</h3>
+            <p>Over fifteen years inside Lahore’s best neighbourhoods. We know the streets, the builders, the schools and what the next block will be worth.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__num">02</span>
+            <h3>Honest, clear advice</h3>
+            <p>Transparent pricing, verified documents and no pressure. We tell you what a property is truly worth and what to check before you commit.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__num">03</span>
+            <h3>Care from viewing to handover</h3>
+            <p>One dedicated contact manages viewings, negotiation, legal checks and transfer, so the whole process feels calm and complete.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials (sample text: replace with real client quotes) ===== -->
+    <section class="section" aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Client stories</p>
+          <h2 id="quotes-title">In their words.</h2>
+        </div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote class="quote__text">“They showed us a home in DHA we hadn’t even considered. Every document was checked and explained, and the whole process felt unhurried.”</blockquote>
+            <figcaption class="quote__by"><strong>Ayesha &amp; Imran Qureshi</strong>Bought in DHA Phase 6</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote class="quote__text">“I was relocating from Dubai and handled the whole purchase remotely. Honest video walkthroughs and never a hint of pressure.”</blockquote>
+            <figcaption class="quote__by"><strong>Faisal Chaudhry</strong>Bought in Gulberg</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote class="quote__text">“Our tenants have stayed four years. The rentals team screens carefully and manages everything, so we never have a headache.”</blockquote>
+            <figcaption class="quote__by"><strong>Dr. Nadia Sheikh</strong>Landlord, Model Town</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Closing call to action ===== -->
+    <section class="section section--dark cta" aria-labelledby="cta-title">
+      <div class="container reveal">
+        <p class="eyebrow">Let’s talk</p>
+        <h2 id="cta-title">Ready to find your place in Lahore?</h2>
+        <p>Tell us what you’re looking for and we’ll arrange viewings around your schedule. Our office on Main Boulevard is open Monday to Saturday.</p>
+        <div class="cta__actions">
+          <a class="btn btn--accent" href="properties.html">Browse properties</a>
+          <a class="btn btn--light" href="contact.html">Talk to our team</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Haveli &amp; Co. Realty, home">
+            <span class="brand__name"><strong>Haveli</strong> &amp; Co.</span>
+            <span class="brand__tag">Realty</span>
+          </a>
+          <p>Find a place that feels like home. Residential sales and rentals across Lahore since 2009.</p>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Areas we cover</h2>
+          <ul class="footer-list">
+            <li><a href="properties.html?location=DHA">DHA</a></li>
+            <li><a href="properties.html?location=Gulberg">Gulberg</a></li>
+            <li><a href="properties.html?location=Bahria%20Town">Bahria Town</a></li>
+            <li><a href="properties.html?location=Johar%20Town">Johar Town</a></li>
+            <li><a href="properties.html?location=Model%20Town">Model Town</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Visit us</h2>
+          <address class="footer-contact">
+            24-B Main Boulevard,<br>Gulberg III, Lahore<br>
+            <a href="tel:+923001234567">+92 300 1234567</a><br>
+            <a href="mailto:info@havelirealty.com">info@havelirealty.com</a><br>
+            Mon&ndash;Sat 9:00 AM&ndash;6:00 PM<br>Sunday closed
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Haveli &amp; Co. Realty. All rights reserved.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/preview.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+</body></html>

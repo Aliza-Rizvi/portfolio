@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Properties for Sale and Rent in Lahore | Haveli &amp; Co. Realty</title>
+  <meta name="description" content="Browse houses, apartments and plots for sale and rent in DHA, Gulberg, Bahria Town, Johar Town and Model Town, Lahore. Filter by price, type and bedrooms.">
+  <meta name="theme-color" content="#FAF9F6">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haveli &amp; Co. Realty">
+  <meta property="og:locale" content="en_PK">
+  <meta property="og:title" content="Properties for Sale and Rent in Lahore | Haveli &amp; Co. Realty">
+  <meta property="og:description" content="Houses, apartments and plots across DHA, Gulberg, Bahria Town, Johar Town and Model Town.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F1F1F'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' text-anchor='middle' fill='%23B08D57'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Haveli &amp; Co. Realty, home">
+        <span class="brand__name"><strong>Haveli</strong> &amp; Co.</span>
+        <span class="brand__tag">Realty</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html" aria-current="page">Properties</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="nav-saved" href="properties.html?saved=1" data-saved-link aria-label="Saved properties (0)">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="nav-saved__count" data-fav-count hidden>0</span>
+        </a>
+        <a class="btn btn--primary header-cta" href="contact.html">Book a viewing</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Properties</p>
+        <h1 id="page-title">Find your next address.</h1>
+        <p class="lead">Browse our current homes, apartments and plots. Filter by area, type, price and bedrooms, and save the ones you love.</p>
+      </div>
+    </section>
+
+    <section class="listing-area" aria-label="Property listings">
+      <div class="container">
+
+        <!-- Filters + sorting. Options for location, type and price are filled in by js/main.js from js/data.js -->
+        <form id="filters" class="filters" aria-label="Filter and sort properties">
+          <button type="button" id="filters-toggle" class="filters__toggle" aria-expanded="false" aria-controls="filters-panel">
+            <span>Filters <span class="filters__badge" id="filters-badge" hidden>0</span></span>
+          </button>
+          <div id="filters-panel" class="filters__panel">
+            <div class="filters__grid">
+              <div>
+                <label for="f-status">Buy or rent</label>
+                <select id="f-status" name="status">
+                  <option value="">Buy or rent</option>
+                  <option value="sale">Buy</option>
+                  <option value="rent">Rent</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-location">Location</label>
+                <select id="f-location" name="location"><option value="">All areas</option></select>
+              </div>
+              <div>
+                <label for="f-type">Type</label>
+                <select id="f-type" name="type"><option value="">All types</option></select>
+              </div>
+              <div>
+                <label for="f-price">Price</label>
+                <select id="f-price" name="price"><option value="">Any price</option></select>
+              </div>
+              <div>
+                <label for="f-beds">Bedrooms</label>
+                <select id="f-beds" name="beds">
+                  <option value="">Any</option>
+                  <option value="1">1+</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                  <option value="4">4+</option>
+                  <option value="5">5+</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-sort">Sort by</label>
+                <select id="f-sort" name="sort">
+                  <option value="newest">Newest first</option>
+                  <option value="price-asc">Price: low to high</option>
+                  <option value="price-desc">Price: high to low</option>
+                </select>
+              </div>
+            </div>
+            <div class="filters__foot">
+              <div class="filters__checks">
+                <label class="check"><input type="checkbox" id="f-luxury" name="luxury"> Luxury only</label>
+                <label class="check"><input type="checkbox" id="f-saved" name="saved"> Saved only</label>
+              </div>
+              <button type="button" class="link-btn" id="reset-filters">Reset all filters</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Live results count (announced to screen readers when it changes) -->
+        <div class="results-bar">
+          <h2 class="visually-hidden">Property results</h2>
+          <p class="results-count" id="results-count" role="status"></p>
+          <p class="results-hint" id="results-hint" hidden>Price sorting applies within Buy and Rent listings separately.</p>
+        </div>
+
+        <div class="cards" id="results-grid"></div>
+        <noscript><p>Please enable JavaScript to browse and filter our listings, or call us on <a href="tel:+923001234567">+92 300 1234567</a>.</p></noscript>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <h2>No properties match those filters</h2>
+          <p>Try widening your search, or <a href="contact.html">tell us what you need</a> and we’ll look for it on your behalf.</p>
+          <button type="button" class="btn btn--primary" id="empty-reset">Clear all filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Haveli &amp; Co. Realty, home">
+            <span class="brand__name"><strong>Haveli</strong> &amp; Co.</span>
+            <span class="brand__tag">Realty</span>
+          </a>
+          <p>Find a place that feels like home. Residential sales and rentals across Lahore since 2009.</p>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Areas we cover</h2>
+          <ul class="footer-list">
+            <li><a href="properties.html?location=DHA">DHA</a></li>
+            <li><a href="properties.html?location=Gulberg">Gulberg</a></li>
+            <li><a href="properties.html?location=Bahria%20Town">Bahria Town</a></li>
+            <li><a href="properties.html?location=Johar%20Town">Johar Town</a></li>
+            <li><a href="properties.html?location=Model%20Town">Model Town</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Visit us</h2>
+          <address class="footer-contact">
+            24-B Main Boulevard,<br>Gulberg III, Lahore<br>
+            <a href="tel:+923001234567">+92 300 1234567</a><br>
+            <a href="mailto:info@havelirealty.com">info@havelirealty.com</a><br>
+            Mon&ndash;Sat 9:00 AM&ndash;6:00 PM<br>Sunday closed
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Haveli &amp; Co. Realty. All rights reserved.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/preview.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

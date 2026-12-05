@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soomi — Vegan K-beauty, elevated</title>
+  <meta name="description" content="Soomi is a vegan, cruelty-free Korean beauty house. Glass-skin lip tints, cloud cushion foundations and plant-powered skincare, formulated in Seoul.">
+  <meta name="theme-color" content="#0c0a0b">
+  <meta property="og:title" content="Soomi — Vegan K-beauty, elevated">
+  <meta property="og:description" content="Vegan, cruelty-free Korean makeup and skincare. Clean formulas, glass-skin finishes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/lip.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e2658f'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='serif' font-size='18' fill='%230c0a0b'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body data-page="home">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__content">
+        <span class="eyebrow" data-reveal>Vegan · Cruelty-free · Seoul-formulated</span>
+        <h1 data-reveal>Clean beauty,<br><em>glass-skin</em> finish.</h1>
+        <p class="lead" data-reveal>Korean beauty rituals, re-imagined without a single animal ingredient. Dewy tints, cloud-soft cushions and plant-powered skincare for every skin.</p>
+        <div class="hero__actions" data-reveal>
+          <a href="shop.html" class="btn">Shop the collection</a>
+          <a href="about.html" class="btn btn--ghost">Our story</a>
+        </div>
+      </div>
+      <div class="hero__stage">
+        <div class="hero__canvas" aria-hidden="true"></div>
+        <div class="hero__fallback"><img src="assets/img/hero-lipstick.png" alt="Soomi Glass Dew Lip Tint in a black lacquer tube with a pink band" width="267" height="820"></div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">Scroll</div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>100% Vegan</span><span>Cruelty-free</span><span>Fragrance-conscious</span><span>Dermatologist tested</span><span>Formulated in Seoul</span><span>Recyclable packaging</span>
+        <span>100% Vegan</span><span>Cruelty-free</span><span>Fragrance-conscious</span><span>Dermatologist tested</span><span>Formulated in Seoul</span><span>Recyclable packaging</span>
+      </div>
+    </div>
+
+    <!-- ================= FEATURED ================= -->
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">The edit</span>
+            <h2 id="featured-title">Featured this season</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">View all products <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid-4 products" data-featured></div>
+      </div>
+    </section>
+
+    <!-- ================= VALUES ================= -->
+    <section class="section section--beige" aria-labelledby="values-title">
+      <div class="container">
+        <div class="text-center" data-reveal>
+          <span class="eyebrow">Our promise</span>
+          <h2 id="values-title">Beauty with a conscience</h2>
+          <div class="thin-line"></div>
+        </div>
+        <div class="grid grid-3 values mt-40">
+          <article class="value" data-reveal>
+            <div class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5 0-8-4-8-8 0-4 3-5 3-9 3 1 4 4 4 6 0-3 2-5 4-6 1 4 5 5 5 9 0 4-3 8-8 8z"/></svg></div>
+            <h3>100% vegan</h3>
+            <p>No beeswax, no carmine, no lanolin, no snail mucin. Every formula is plant-derived or lab-grown — and certified by The Vegan Society.</p>
+          </article>
+          <article class="value" data-reveal>
+            <div class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div>
+            <h3>Clinically kind</h3>
+            <p>Tested on 200 real faces across every skin type, never on animals. Hypoallergenic, non-comedogenic and free of 1,400+ restricted ingredients.</p>
+          </article>
+          <article class="value" data-reveal>
+            <div class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c0-7 5-13 16-16-1 9-5 15-12 16"/><path d="M4 20c3-5 7-8 11-10"/></svg></div>
+            <h3>Gently made</h3>
+            <p>Glass and aluminium packaging, refillable cushions, carbon-neutral shipping, and a take-back program for every empty.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDITORIAL ================= -->
+    <section class="section" aria-labelledby="editorial-title">
+      <div class="container editorial">
+        <div class="editorial__img" data-reveal>
+          <img src="assets/img/editorial.jpg" alt="Soomi lip tint, cream blush and serum on black pedestals in front of a pink arch" loading="lazy" width="900" height="1125">
+          <div class="editorial__img--sm"><img src="assets/img/texture.jpg" alt="Four Soomi lip tints with matching shade swatches on pink" loading="lazy" width="600" height="600"></div>
+        </div>
+        <div data-reveal>
+          <span class="eyebrow">The Soomi glow</span>
+          <h2 id="editorial-title">Skin first.<br>Makeup second.</h2>
+          <p>The Korean approach to beauty starts with skin that looks like it is lit from inside. Our makeup is formulated as skincare — hyaluronic lip tints, cushion foundations with 70% serum, blushes that hydrate while they colour.</p>
+          <p>The result is a finish that looks like your skin, on its best day.</p>
+          <a href="about.html" class="link-arrow mt-24">Read our story <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BESTSELLERS ================= -->
+    <section class="section section--blush" aria-labelledby="best-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Loved by thousands</span>
+            <h2 id="best-title">Bestsellers</h2>
+          </div>
+          <a href="shop.html?sort=rating" class="link-arrow">Shop bestsellers <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid-4 products" data-bestsellers></div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="text-center" data-reveal>
+          <span class="eyebrow">Kind words</span>
+          <h2 id="testimonials-title">From the Soomi community</h2>
+          <div class="thin-line"></div>
+        </div>
+        <div class="grid grid-3 testimonials mt-40" data-testimonials></div>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="section section--tight" aria-labelledby="news-title">
+      <div class="container">
+        <div class="newsletter" data-reveal>
+          <span class="eyebrow">Join the house</span>
+          <h2 id="news-title">10% off your first ritual</h2>
+          <p>New launches, Seoul beauty notes and early access. No noise, unsubscribe any time.</p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <div class="form-row">
+              <label for="nl-email" class="visually-hidden">Email address</label>
+              <input type="email" id="nl-email" name="email" placeholder="Your email address" autocomplete="email" required>
+              <button type="submit" class="btn btn--gold">Subscribe</button>
+            </div>
+            <p class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script type="module" src="js/hero3d.js" onerror="window.SOOMI && SOOMI.heroFallback && SOOMI.heroFallback()"></script>
+</body>
+</html>
+
+</body></html>

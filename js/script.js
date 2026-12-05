@@ -4,6 +4,8 @@
 // To add a project, copy one object and change the text.
 // "image" is empty for now: put a screenshot path like "images/haveli.png" later.
 // "links" are the buttons on the card that open the live project.
+// "projects/..." links open copies hosted in this repo (anyone can open them).
+// claude.ai links are client demos that open after logging in.
 // =========================================
 const projects = [
   {
@@ -15,7 +17,7 @@ const projects = [
     image: "",
     description: "5-page real estate website for a Lahore agency: property filters, sorting, detail pages, favourites and form checks.",
     tags: ["HTML", "CSS", "JavaScript"],
-    links: [{ label: "View site", url: "https://claude.ai/artifact/9cEJcxq4AJUfiFq57opD5f" }]
+    links: [{ label: "View site", url: "projects/haveli/index.html" }]
   },
   {
     title: "LevelUp Gear",
@@ -48,7 +50,7 @@ const projects = [
     image: "",
     description: "Velours, d'orvain and nikee: mobile-first stores with cart, WhatsApp checkout and an owner panel. nikee has a 3D shoe viewer.",
     tags: ["HTML", "CSS", "JavaScript", "Three.js"],
-    links: [{ label: "Velours", url: "https://claude.ai/artifact/9Bo9nRZkMkozQbhVRyC7tf" }, { label: "d'orvain", url: "https://claude.ai/artifact/C5KQWjyiVGZN3z8rzH2xM7" }, { label: "nikee", url: "https://claude.ai/artifact/3orw5myhnEJzTCaMznKCBy" }]
+    links: [{ label: "Velours", url: "projects/velours/index.html" }, { label: "d'orvain", url: "projects/dorvain/index.html" }, { label: "nikee", url: "https://claude.ai/artifact/3orw5myhnEJzTCaMznKCBy" }]
   },
   {
     title: "Soomi Cosmetics",
@@ -59,7 +61,7 @@ const projects = [
     image: "",
     description: "5-page vegan K-beauty website with a 3D lipstick, shade-changing product viewer, cart and checkout.",
     tags: ["Three.js", "GSAP", "JavaScript"],
-    links: [{ label: "View site", url: "https://claude.ai/artifact/D6V5fEjiH1i58sDM8vd6Fg" }]
+    links: [{ label: "View site", url: "projects/soomi/index.html" }]
   },
   {
     title: "Quality Chicken Shop Hisaab",
@@ -124,7 +126,7 @@ const projects = [
     image: "",
     description: "Real estate demo designed from Archaeo Design Vault references: buy/rent search, payment calculator and agent profiles.",
     tags: ["HTML", "CSS", "Design Vault"],
-    links: [{ label: "View site", url: "https://claude.ai/artifact/JSmpZN3kELmNBUaJG6pYQu" }]
+    links: [{ label: "View site", url: "projects/mehrab/index.html" }]
   },
   {
     title: "Tornado Fries App Upgrade",

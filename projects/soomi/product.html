@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product — Soomi</title>
+  <meta name="description" content="Soomi vegan K-beauty product details, shades, ingredients and reviews.">
+  <meta name="theme-color" content="#0c0a0b">
+  <meta property="og:title" content="Soomi product">
+  <meta property="og:type" content="product">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e2658f'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='serif' font-size='18' fill='%230c0a0b'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body data-page="product">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <main id="main" class="page-offset">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span data-crumb-cat></span> / <span data-crumb-name aria-current="page"></span></nav>
+
+      <div class="product">
+        <!-- Viewer -->
+        <div class="viewer" data-reveal>
+          <div class="viewer__stage">
+            <div class="viewer__pane is-active" data-viewer-3d aria-label="Interactive 3D product view"></div>
+            <div class="viewer__pane" data-viewer-photo><img data-pd-img src="" alt="" width="800" height="1000"></div>
+            <span class="viewer__hint" data-viewer-hint>Drag to rotate</span>
+          </div>
+          <div class="viewer__tabs" role="group" aria-label="View mode">
+            <button class="is-active" data-view="3d" aria-pressed="true">3D view</button>
+            <button data-view="photo" aria-pressed="false">Photo</button>
+          </div>
+        </div>
+
+        <!-- Details -->
+        <div class="pd" data-reveal>
+          <span class="pd__cat" data-pd-cat></span>
+          <h1 data-pd-name></h1>
+          <div class="pd__rating"><span class="stars" data-pd-stars></span><span data-pd-rating></span><a href="#reviews" data-pd-reviews></a></div>
+          <div class="pd__price" data-pd-price></div>
+          <p class="pd__desc" data-pd-desc></p>
+
+          <div class="option-group" data-shades hidden>
+            <div class="option-group__label">Shade <span data-shade-name></span></div>
+            <div class="swatches" data-swatches></div>
+          </div>
+          <div class="option-group" data-sizes hidden>
+            <div class="option-group__label">Size</div>
+            <div class="sizes" data-size-list></div>
+          </div>
+
+          <div class="pd__buy">
+            <div class="qty">
+              <button type="button" data-pd-qty="-1" aria-label="Decrease quantity">−</button>
+              <input type="number" value="1" min="1" max="10" data-pd-qty-input aria-label="Quantity">
+              <button type="button" data-pd-qty="1" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="btn" data-pd-add>Add to bag</button>
+            <button class="icon-btn card__wish" style="position:static" data-pd-wish aria-label="Save to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg></button>
+          </div>
+
+          <ul class="pd__perks">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> 100% vegan</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> <span data-pd-ship>Complimentary shipping</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg> 30-day returns</li>
+          </ul>
+
+          <div class="accordion">
+            <div class="accordion__item">
+              <button class="accordion__btn" aria-expanded="true" aria-controls="acc-ingredients">Ingredients <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+              <div class="accordion__panel is-open" id="acc-ingredients"><div><p data-pd-ingredients></p></div></div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__btn" aria-expanded="false" aria-controls="acc-howto">How to use <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+              <div class="accordion__panel" id="acc-howto"><div><p data-pd-howto></p></div></div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__btn" aria-expanded="false" aria-controls="acc-shipping">Shipping &amp; returns <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+              <div class="accordion__panel" id="acc-shipping"><div><p>Orders ship within 24 hours from Karachi. Standard delivery takes 2–4 working days nationwide. Unopened products can be returned within 30 days for a full refund.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews -->
+    <section class="section section--beige" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="eyebrow">What people say</span><h2 id="reviews-title">Reviews</h2></div>
+        </div>
+        <div class="review-summary" data-reveal>
+          <div class="review-summary__score" data-pd-rating-big></div>
+          <div><div class="stars" data-pd-stars-big></div><p data-pd-reviews-count></p></div>
+        </div>
+        <div class="grid grid-3 reviews" data-reviews></div>
+      </div>
+    </section>
+
+    <!-- Related -->
+    <section class="section" aria-labelledby="related-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="eyebrow">Complete the ritual</span><h2 id="related-title">You may also love</h2></div>
+          <a href="shop.html" class="link-arrow">View all <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid-4 products" data-related></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/product.js" defer></script>
+  <script type="module" src="js/product3d.js" onerror="window.SOOMI && SOOMI.viewerFallback && SOOMI.viewerFallback()"></script>
+</body>
+</html>

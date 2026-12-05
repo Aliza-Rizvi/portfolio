@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Checkout — Soomi</title>
+  <meta name="description" content="Get in touch with Soomi, read our FAQ, or complete your order securely at checkout.">
+  <meta name="theme-color" content="#0c0a0b">
+  <meta property="og:title" content="Contact &amp; Checkout — Soomi">
+  <meta property="og:description" content="Write to us, browse the FAQ or complete your Soomi order.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e2658f'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='serif' font-size='18' fill='%230c0a0b'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body data-page="contact">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <main id="main" class="page-offset">
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-info" data-reveal>
+          <span class="eyebrow">Say hello</span>
+          <h1 id="contact-title" style="font-size:clamp(2.4rem,5vw,4rem)">We'd love to hear from you.</h1>
+          <p class="lead">Shade advice, order questions, press or wholesale — write to us and a real person from the Soomi studio will reply within one working day.</p>
+          <ul>
+            <li><strong>Email</strong><a href="mailto:hello@soomi.beauty" data-cfg-email>hello@soomi.beauty</a></li>
+            <li><strong>Phone</strong><a href="tel:+923000000000" data-cfg-phone>+92 300 000 0000</a></li>
+            <li><strong>Studio</strong><span data-cfg-address>Studio 4, Clifton, Karachi</span></li>
+            <li><strong>Hours</strong>Monday – Saturday, 10:00 – 18:00 PKT</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" data-contact-form novalidate data-reveal>
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-name">Name</label>
+              <input type="text" id="c-name" name="name" autocomplete="name" data-rules="required|min:2">
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" name="email" autocomplete="email" data-rules="required|email">
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field full">
+              <label for="c-topic">Topic</label>
+              <select id="c-topic" name="topic">
+                <option>Shade advice</option><option>My order</option><option>Returns</option><option>Wholesale</option><option>Press</option><option>Something else</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" data-rules="required|min:10"></textarea>
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn mt-24">Send message</button>
+          <p class="form-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--beige" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="text-center" data-reveal>
+          <span class="eyebrow">Good to know</span>
+          <h2 id="faq-title">Frequently asked</h2>
+          <div class="thin-line"></div>
+        </div>
+        <div class="faq accordion mt-40" data-reveal>
+          <div class="accordion__item">
+            <button class="accordion__btn" aria-expanded="false" aria-controls="faq-1">Are all Soomi products really vegan? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion__panel" id="faq-1"><div><p>Yes — every product is certified by The Vegan Society and we never test on animals, in any market. Our "mucin" is bio-fermented from plants, our pigments are mineral or fruit-derived, and our waxes come from candelilla and carnauba.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__btn" aria-expanded="false" aria-controls="faq-2">How do I find my cushion shade? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion__panel" id="faq-2"><div><p>Our four shades follow the Korean numbering system: 13 is the fairest, 25 the deepest, with 21 and 23 in between. If you fall between two, choose the lighter one — the formula oxidises very slightly warmer. Still unsure? Send us a daylight photo and we will match you.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__btn" aria-expanded="false" aria-controls="faq-3">How long does shipping take? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion__panel" id="faq-3"><div><p>Orders ship within 24 hours from our Karachi studio. Karachi deliveries arrive next day; the rest of Pakistan takes 2–4 working days. Shipping is complimentary on orders over Rs 6,000, otherwise a flat Rs 350.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__btn" aria-expanded="false" aria-controls="faq-4">What is your returns policy? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion__panel" id="faq-4"><div><p>Unopened products can be returned within 30 days for a full refund. If a shade is wrong, we will exchange it even if it has been swatched once — just write to us first.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__btn" aria-expanded="false" aria-controls="faq-5">Are your products suitable for sensitive skin? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion__panel" id="faq-5"><div><p>Every formula is dermatologist tested and hypoallergenic. The skincare range is fragrance-free; our makeup and body products use a low dose of vegan fragrance, which we list on each product page so you can decide.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHECKOUT ================= -->
+    <section class="section" id="checkout" aria-labelledby="checkout-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="eyebrow">Your bag</span><h2 id="checkout-title">Checkout</h2></div>
+        </div>
+        <div class="checkout-layout">
+          <form class="checkout-form" data-checkout-form novalidate data-reveal>
+            <fieldset>
+              <legend>Contact</legend>
+              <div class="form-grid">
+                <div class="field"><label for="k-email">Email</label><input type="email" id="k-email" name="email" autocomplete="email" data-rules="required|email"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field"><label for="k-phone">Phone</label><input type="tel" id="k-phone" name="phone" autocomplete="tel" data-rules="required|phone"><span class="field__error" aria-live="polite"></span></div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Delivery</legend>
+              <div class="form-grid">
+                <div class="field"><label for="k-first">First name</label><input type="text" id="k-first" name="first" autocomplete="given-name" data-rules="required"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field"><label for="k-last">Last name</label><input type="text" id="k-last" name="last" autocomplete="family-name" data-rules="required"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field full"><label for="k-address">Address</label><input type="text" id="k-address" name="address" autocomplete="street-address" data-rules="required|min:6"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field"><label for="k-city">City</label><input type="text" id="k-city" name="city" autocomplete="address-level2" data-rules="required"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field"><label for="k-postal">Postal code</label><input type="text" id="k-postal" name="postal" autocomplete="postal-code" data-rules="required|min:4"><span class="field__error" aria-live="polite"></span></div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Payment</legend>
+              <div class="form-grid">
+                <div class="field full"><label for="k-card">Card number</label><input type="text" id="k-card" name="card" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242" data-rules="required|card"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field"><label for="k-exp">Expiry (MM/YY)</label><input type="text" id="k-exp" name="exp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" data-rules="required|expiry"><span class="field__error" aria-live="polite"></span></div>
+                <div class="field"><label for="k-cvv">CVV</label><input type="text" id="k-cvv" name="cvv" inputmode="numeric" autocomplete="cc-csc" data-rules="required|cvv"><span class="field__error" aria-live="polite"></span></div>
+              </div>
+            </fieldset>
+            <button type="submit" class="btn btn--block" data-place-order>Place order</button>
+            <p class="form-msg" aria-live="polite"></p>
+          </form>
+
+          <aside class="summary" data-reveal aria-label="Order summary">
+            <h3>Order summary</h3>
+            <div data-summary></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

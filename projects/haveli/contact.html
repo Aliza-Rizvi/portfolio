@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Haveli &amp; Co. Realty, Gulberg III, Lahore</title>
+  <meta name="description" content="Contact Haveli &amp; Co. Realty at 24-B Main Boulevard, Gulberg III, Lahore. Call +92 300 1234567 or send a message. Open Monday to Saturday, 9 AM to 6 PM.">
+  <meta name="theme-color" content="#FAF9F6">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haveli &amp; Co. Realty">
+  <meta property="og:locale" content="en_PK">
+  <meta property="og:title" content="Contact Haveli &amp; Co. Realty">
+  <meta property="og:description" content="Visit us on Main Boulevard, Gulberg III, call +92 300 1234567 or send a message.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F1F1F'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' text-anchor='middle' fill='%23B08D57'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Haveli &amp; Co. Realty, home">
+        <span class="brand__name"><strong>Haveli</strong> &amp; Co.</span>
+        <span class="brand__tag">Realty</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="nav-saved" href="properties.html?saved=1" data-saved-link aria-label="Saved properties (0)">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="nav-saved__count" data-fav-count hidden>0</span>
+        </a>
+        <a class="btn btn--primary header-cta" href="contact.html">Book a viewing</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1 id="page-title">Let’s talk about your next move.</h1>
+        <p class="lead">Whether you’re buying, renting or selling, send us a message or call the office. We reply within one working day.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact details and form">
+      <div class="container contact-grid">
+
+        <!-- ===== Contact form (front-end validation only) =====
+             To receive messages, set the endpoint on the <form> tag below, e.g. Formspree:
+             data-endpoint="https://formspree.io/f/YOUR_FORM_ID"
+             Leave it empty to only simulate sending (nothing is delivered). See README.md. -->
+        <div class="contact-form-card reveal">
+          <h2>Send us a message</h2>
+          <p class="note note--flush">Fields marked with * are required.</p>
+          <div class="form-wrap">
+            <form class="form" data-form novalidate data-endpoint="" aria-label="Contact form">
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="contact-name">Full name *</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" required data-label="name" aria-describedby="contact-name-error">
+                  <p class="field-error" id="contact-name-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="contact-email">Email *</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" required data-label="email address" aria-describedby="contact-email-error">
+                  <p class="field-error" id="contact-email-error" hidden></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label class="field__label" for="contact-phone">Phone <span class="optional">(optional)</span></label>
+                  <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" data-type="phone" placeholder="0300 1234567" aria-describedby="contact-phone-error">
+                  <p class="field-error" id="contact-phone-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="contact-subject">I’m interested in *</label>
+                  <select id="contact-subject" name="topic" required data-required-msg="Please choose what your enquiry is about." aria-describedby="contact-subject-error">
+                    <option value="">Choose a topic</option>
+                    <option value="Buying a property">Buying a property</option>
+                    <option value="Renting a property">Renting a property</option>
+                    <option value="Selling or listing my property">Selling or listing my property</option>
+                    <option value="Something else">Something else</option>
+                  </select>
+                  <p class="field-error" id="contact-subject-error" hidden></p>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="contact-message">Message *</label>
+                <textarea id="contact-message" name="message" rows="6" required minlength="10" data-label="message" aria-describedby="contact-message-error"></textarea>
+                <p class="field-error" id="contact-message-error" hidden></p>
+              </div>
+              <!-- Spam trap: hidden from people, bots fill it in. -->
+              <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+              <p class="form-alert" role="alert" hidden></p>
+              <button class="btn btn--primary" type="submit">Send message</button>
+            </form>
+            <div class="form-success" role="status" tabindex="-1" hidden>
+              <h3>Thank you, your message is on its way</h3>
+              <p>We’ve received your message and will reply within one working day (Mon&ndash;Sat, 9:00 AM&ndash;6:00 PM).</p>
+              <button type="button" class="btn btn--ghost" data-form-reset>Send another message</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Office details ===== -->
+        <div class="reveal">
+          <p class="eyebrow">Visit or call</p>
+          <h2>Our office</h2>
+          <dl class="info-list">
+            <div>
+              <dt>Address</dt>
+              <dd><address>24-B Main Boulevard,<br>Gulberg III,<br>Lahore, Pakistan</address></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+923001234567">+92 300 1234567</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@havelirealty.com">info@havelirealty.com</a></dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd>
+                <table class="hours">
+                  <tbody>
+                    <tr><th scope="row">Monday &ndash; Saturday</th><td>9:00 AM &ndash; 6:00 PM</td></tr>
+                    <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+                  </tbody>
+                </table>
+                <span class="status-dot" data-open-status></span>
+              </dd>
+            </div>
+          </dl>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Gulberg+III+Lahore+Pakistan" target="_blank" rel="noopener noreferrer">Get directions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Map ===== -->
+    <section class="section section--flush-top" aria-labelledby="map-title">
+      <div class="container">
+        <h2 id="map-title" class="visually-hidden">Map of our office in Gulberg III, Lahore</h2>
+        <div class="map-embed map-embed--tall">
+          <iframe title="Google Map of Gulberg III, Lahore, where Haveli &amp; Co. Realty is located" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=Gulberg+III,+Lahore,+Pakistan&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Haveli &amp; Co. Realty, home">
+            <span class="brand__name"><strong>Haveli</strong> &amp; Co.</span>
+            <span class="brand__tag">Realty</span>
+          </a>
+          <p>Find a place that feels like home. Residential sales and rentals across Lahore since 2009.</p>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Haveli &amp; Co. Realty on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Areas we cover</h2>
+          <ul class="footer-list">
+            <li><a href="properties.html?location=DHA">DHA</a></li>
+            <li><a href="properties.html?location=Gulberg">Gulberg</a></li>
+            <li><a href="properties.html?location=Bahria%20Town">Bahria Town</a></li>
+            <li><a href="properties.html?location=Johar%20Town">Johar Town</a></li>
+            <li><a href="properties.html?location=Model%20Town">Model Town</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Visit us</h2>
+          <address class="footer-contact">
+            24-B Main Boulevard,<br>Gulberg III, Lahore<br>
+            <a href="tel:+923001234567">+92 300 1234567</a><br>
+            <a href="mailto:info@havelirealty.com">info@havelirealty.com</a><br>
+            Mon&ndash;Sat 9:00 AM&ndash;6:00 PM<br>Sunday closed
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Haveli &amp; Co. Realty. All rights reserved.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/preview.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
