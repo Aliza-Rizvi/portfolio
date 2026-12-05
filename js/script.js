@@ -3,6 +3,7 @@
 // Every project is one object in this array.
 // To add a project, copy one object and change the text.
 // "image" is empty for now: put a screenshot path like "images/haveli.png" later.
+// "links" are the buttons on the card that open the live project.
 // =========================================
 const projects = [
   {
@@ -13,7 +14,8 @@ const projects = [
     color: "#e9dcc6",
     image: "",
     description: "5-page real estate website for a Lahore agency: property filters, sorting, detail pages, favourites and form checks.",
-    tags: ["HTML", "CSS", "JavaScript"]
+    tags: ["HTML", "CSS", "JavaScript"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/9cEJcxq4AJUfiFq57opD5f" }]
   },
   {
     title: "LevelUp Gear",
@@ -23,7 +25,8 @@ const projects = [
     color: "#d9d2f5",
     image: "",
     description: "Gaming store turned into a WordPress theme + plugin with WooCommerce checkout, city-wise delivery and a team dashboard.",
-    tags: ["WordPress", "PHP", "WooCommerce"]
+    tags: ["WordPress", "PHP", "WooCommerce"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/VkwbLrnJ8UaSrjHBxNKqLb" }]
   },
   {
     title: "dumplify (WordPress)",
@@ -33,7 +36,8 @@ const projects = [
     color: "#f5e1c8",
     image: "",
     description: "Theme + plugin for a dumpling kitchen: real menu, live order board and staff roles. Sent as a free demo for cold outreach.",
-    tags: ["WordPress", "PHP", "REST API"]
+    tags: ["WordPress", "PHP", "REST API"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/R9KLo8icrdmDrk8AAUxhhH" }]
   },
   {
     title: "Online stores",
@@ -43,7 +47,8 @@ const projects = [
     color: "#f6d9e3",
     image: "",
     description: "Velours, d'orvain and nikee: mobile-first stores with cart, WhatsApp checkout and an owner panel. nikee has a 3D shoe viewer.",
-    tags: ["HTML", "CSS", "JavaScript", "Three.js"]
+    tags: ["HTML", "CSS", "JavaScript", "Three.js"],
+    links: [{ label: "Velours", url: "https://claude.ai/artifact/9Bo9nRZkMkozQbhVRyC7tf" }, { label: "d'orvain", url: "https://claude.ai/artifact/C5KQWjyiVGZN3z8rzH2xM7" }, { label: "nikee", url: "https://claude.ai/artifact/3orw5myhnEJzTCaMznKCBy" }]
   },
   {
     title: "Soomi Cosmetics",
@@ -53,7 +58,8 @@ const projects = [
     color: "#f3cfd9",
     image: "",
     description: "5-page vegan K-beauty website with a 3D lipstick, shade-changing product viewer, cart and checkout.",
-    tags: ["Three.js", "GSAP", "JavaScript"]
+    tags: ["Three.js", "GSAP", "JavaScript"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/D6V5fEjiH1i58sDM8vd6Fg" }]
   },
   {
     title: "Quality Chicken Shop Hisaab",
@@ -63,7 +69,8 @@ const projects = [
     color: "#f2e3b8",
     image: "",
     description: "Daily ledger apps for a chicken shop: owner and worker PINs, locked days, monthly and yearly totals saved in Google Sheets.",
-    tags: ["Apps Script", "Google Sheets", "Netlify"]
+    tags: ["Apps Script", "Google Sheets", "Netlify"],
+    links: [{ label: "View app", url: "https://claude.ai/artifact/828J4tBruDhzKEKYXGuaHm" }]
   },
   {
     title: "Lumora Assets",
@@ -73,7 +80,8 @@ const projects = [
     color: "#d5e4f2",
     image: "",
     description: "Template marketplace with live search, command palette, before/after slider and a WebGL hero.",
-    tags: ["JavaScript", "Three.js"]
+    tags: ["JavaScript", "Three.js"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/YJ3hkkeoLYN4teakR3D64j" }]
   },
   {
     title: "DM OS",
@@ -93,7 +101,8 @@ const projects = [
     color: "#efdcc9",
     image: "",
     description: "Cute cafe website with a tabbed menu, deals, booking section and WhatsApp button.",
-    tags: ["HTML", "CSS", "JavaScript"]
+    tags: ["HTML", "CSS", "JavaScript"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/JkfWaC85cf41ERhqi3iGWQ" }]
   },
   {
     title: "Plumbing demo sites",
@@ -103,7 +112,8 @@ const projects = [
     color: "#cde0ef",
     image: "",
     description: "Demo sites for plumbing companies (Gio, Deo, Duke, Fleet, Loop and more). Gio has a 3D house, quote builder and booking form.",
-    tags: ["Three.js", "GSAP", "JavaScript"]
+    tags: ["Three.js", "GSAP", "JavaScript"],
+    links: [{ label: "Gio", url: "https://claude.ai/artifact/6agqNaUBKY3fFmM55cJRk2" }, { label: "Deo", url: "https://claude.ai/artifact/SwfesJiraYnXiKxJk9aC33" }, { label: "Duke", url: "https://claude.ai/artifact/YHLjQHRDuuyVmdfmqhKD9t" }, { label: "Fleet", url: "https://claude.ai/artifact/DXRtVwXuyAYbRPyE8varG3" }, { label: "Loop", url: "https://claude.ai/artifact/DdgapumffRAcAfsQHFy8Uk" }]
   },
   {
     title: "Mehrab Estates",
@@ -113,7 +123,8 @@ const projects = [
     color: "#e0dcef",
     image: "",
     description: "Real estate demo designed from Archaeo Design Vault references: buy/rent search, payment calculator and agent profiles.",
-    tags: ["HTML", "CSS", "Design Vault"]
+    tags: ["HTML", "CSS", "Design Vault"],
+    links: [{ label: "View site", url: "https://claude.ai/artifact/JSmpZN3kELmNBUaJG6pYQu" }]
   },
   {
     title: "Tornado Fries App Upgrade",
@@ -123,7 +134,8 @@ const projects = [
     color: "#fbd9b0",
     image: "",
     description: "Making my React Native food-ordering app ready for real use: bug fixes, Firebase orders and an Android APK.",
-    tags: ["React Native", "Expo", "Firebase"]
+    tags: ["React Native", "Expo", "Firebase"],
+    links: [{ label: "GitHub", url: "https://github.com/Aliza-Rizvi/tornado-fries" }]
   }
 ];
 
@@ -150,6 +162,11 @@ function showProjects(filter) {
       return `<span class="tag">${t}</span>`;
     }).join("");
 
+    // buttons that open the live project in a new tab
+    const links = (p.links || []).map(function (l) {
+      return `<a class="project-link" href="${l.url}" target="_blank" rel="noopener">${l.label} ↗</a>`;
+    }).join("");
+
     return `
       <article class="project-card">
         <div class="project-thumb" style="background:${p.color}">
@@ -160,6 +177,7 @@ function showProjects(filter) {
           <h3>${p.title}</h3>
           <p>${p.description}</p>
           <div class="tags">${tags}</div>
+          ${links ? `<div class="project-links">${links}</div>` : ""}
         </div>
       </article>`;
   }).join("");
